@@ -1,0 +1,23 @@
+TASK 01 – Writing Better Prompts
+
+1. Vague Prompt:
+Explain climate change
+
+Improved Prompt:
+Explain climate change in 3 simple bullet points for a 12-year-old student.
+
+----------------------------
+
+2. Vague Prompt:
+Write about Python
+
+Improved Prompt:
+Write a short introduction to Python explaining what it is, where it is used, and why beginners like it. Use simple language and keep it under 100 words.
+
+----------------------------
+
+3. Vague Prompt:
+Tell me about AI
+
+Improved Prompt:
+Explain Artificial Intelligence using simple words. Include a definition, two real-life examples, and one advantage.
